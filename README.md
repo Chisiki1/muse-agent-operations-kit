@@ -1,8 +1,10 @@
 # Muse Agent Operations Kit
 
-個人用AIエージェント（Muse）を継続運用するための仕組み一式をまとめた導入キットです。自己改善ループ、検証の規律、仕組みの効果判定と統合・整理・退役、定期実行の設計、外部コンテンツへのセキュリティ境界などを、受け取ったAI自身が読み取って自分の環境へ導入できる「AIへの指示書」の形で記述しています。あわせて、一般コードの潜在不具合を発見し、修正と検証までを一つの手順として回すためのスキル文書（英語版）を2文書収録しています。特定の個人やプロジェクトに依存しない、一般化された設計と手順のみを収録しています。
+## English summary
 
 An adoption kit for operating a personal AI agent (Muse) over time. It documents, in the form of instructions that the receiving AI can read and adopt directly, a complete set of operating mechanisms: self-improvement loops, verification discipline, effectiveness review with consolidation and retirement of mechanisms, scheduled-execution design, and security boundaries for external content. The repository also includes two skill documents (in English) that together specify a systematic procedure for discovering latent defects in general code and carrying them through fixing and verification. Only generalized designs and procedures are included; nothing depends on a specific person or project.
+
+個人用AIエージェント（Muse）を継続運用するための仕組み一式をまとめた導入キットです。自己改善ループ、検証の規律、仕組みの効果判定と統合・整理・退役、定期実行の設計、外部コンテンツへのセキュリティ境界などを、受け取ったAI自身が読み取って自分の環境へ導入できる「AIへの指示書」の形で記述しています。あわせて、一般コードの潜在不具合を発見し、修正と検証までを一つの手順として回すためのスキル文書（英語版）を2文書収録しています。特定の個人やプロジェクトに依存しない、一般化された設計と手順のみを収録しています。
 
 ## 目次 / Contents
 
@@ -96,7 +98,7 @@ Codified mechanisms are sometimes said to become a shackle as base models improv
 
 ## Version
 
-- 導入キット / Adoption kit: Version 1.9 (2026-12-03)
+- 導入キット / Adoption kit: Version 2.0 (2026-12-05)
 - 不具合系スキル / Defect skills: 2026-12-03、2文書構成へ改訂 / Revised 2026-12-03 into a two-document set
 
 ## License
