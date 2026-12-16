@@ -1,0 +1,13 @@
+{
+  "unit": "Example unit",
+  "unit_key": "example-unit",
+  "result": "Sample closure completed and verified.",
+  "evidence_refs": [{"path": "evidence.md", "contains": "example-unit"}],
+  "distillation_ref": {"path": "distill.md", "contains": "example-unit"},
+  "judgments": [
+    {"asset": "checker script", "verb": "use", "ref": {"path": "distill.md", "contains": "checker script"}}
+  ],
+  "prevention_ref": {"id": "PV-0001"},
+  "reflection_refs": [{"destination": "operations log", "path": "reflection.md", "contains": "example-unit"}],
+  "decision_points": [{"point": "ship the sample or not", "presented": "options"}]
+}

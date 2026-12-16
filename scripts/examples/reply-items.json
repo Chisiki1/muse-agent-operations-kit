@@ -1,0 +1,9 @@
+{
+  "items": [
+    {"chat_id": "chat-1", "agent_id": "agent-1", "seq": 10, "chars": 120, "has_token": false, "has_create_options": false, "tail": "Here is the result of the analysis."},
+    {"chat_id": "chat-1", "agent_id": "agent-1", "seq": 11, "chars": 120, "has_token": true, "has_create_options": false, "tail": "Here is the result."},
+    {"chat_id": "chat-1", "agent_id": "agent-1", "seq": 12, "chars": 120, "has_token": false, "has_create_options": true, "tail": "Here is the result."},
+    {"chat_id": "chat-1", "agent_id": "agent-1", "seq": 13, "chars": 120, "has_token": false, "has_create_options": false, "tail": "Done. Next step: tell me which one."}
+  ],
+  "aux": {"boundaries": {"agent-1": [14]}}
+}

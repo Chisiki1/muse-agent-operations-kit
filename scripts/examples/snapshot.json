@@ -1,0 +1,8 @@
+{
+  "generated_at": "2024-01-02T00:00:00+00:00",
+  "checks": [
+    {"name": "ledger_counts", "status": "ok", "summary": "counts match"},
+    {"name": "registry-consistency", "status": "findings", "summary": "heading count differs by 1 (ITEM-A)"},
+    {"name": "stale_entries", "status": "findings", "summary": "3 entries stale (ITEM-B)", "metrics": {"stale": 3}}
+  ]
+}

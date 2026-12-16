@@ -1,0 +1,7 @@
+{
+  "lane_workspaces": {"example-lane": "examples"},
+  "active_unit_surfaces": [],
+  "supervisor_surface": null,
+  "activity_surfaces": [],
+  "activity_glob": null
+}

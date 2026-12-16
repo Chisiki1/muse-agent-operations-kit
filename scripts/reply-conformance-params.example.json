@@ -1,0 +1,13 @@
+{
+  "checker": {
+    "rule_id": "reply-conformance",
+    "checker_mode": "observe",
+    "checker_min_chars": 50,
+    "checker_min_sample": 1,
+    "checker_aux_lookback": 1000,
+    "checker_detect_duplicate_options": true,
+    "suggest_markers": ["Next step:", "Would you like"],
+    "next_action_markers": ["Status update:", "Progress note:"],
+    "checker_excluded_chats": [{"chat_id": "chat-excluded", "reason": "example of an out-of-scope chat"}]
+  }
+}

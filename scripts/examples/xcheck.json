@@ -1,0 +1,7 @@
+{
+  "registry": "obligations.json",
+  "rows": [
+    {"id": "OB-1", "name": "weekly report", "primary_form": "script", "mechanical_connection_count": 0, "mismatch_candidate": true, "mismatch_reason": "declared but not connected"},
+    {"id": "OB-2", "name": "daily report", "primary_form": "script", "mechanical_connection_count": 2, "mismatch_candidate": false, "mismatch_reason": ""}
+  ]
+}

@@ -1,0 +1,4 @@
+[
+  {"session_id": "unit-a1", "label": "final report for unit a1", "launched_at": 1700000000, "deadline": 1700086400, "reported": false},
+  {"session_id": "unit-c3", "label": "final report for unit c3", "launched_at": 1700000000, "deadline": 1999999999, "reported": true}
+]
