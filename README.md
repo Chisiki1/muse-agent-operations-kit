@@ -2,7 +2,7 @@
 
 Operating mechanisms for a personal AI agent, enforced by mechanical gates
 
-**English** | [日本語](README.ja.md)
+**English** | [日本語](README.ja.md) | [Español](README.es.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
